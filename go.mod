@@ -4,7 +4,7 @@ go 1.26.2
 
 require (
 	github.com/glebarez/sqlite v1.11.0
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.60.0
 	golang.org/x/time v0.16.0
 	gorm.io/gorm v1.31.2
 )
